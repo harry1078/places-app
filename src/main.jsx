@@ -7,6 +7,7 @@ import NewPlace from "./places/pages/NewPlace";
 import UserPlaces from "./places/pages/UserPlaces";
 import "./index.css";
 import "leaflet/dist/leaflet.css";
+import UpdatePlace from "./places/pages/UpdatePlace";
 
 const router = createBrowserRouter([
   {
@@ -25,10 +26,10 @@ const router = createBrowserRouter([
         path: "/places/new",
         element: <NewPlace />,
       },
-      // {
-      //   path: "/auth",
-      //   element: <Places />,
-      // },
+      {
+        path: "/places/:placeId",
+        element: <UpdatePlace />,
+      },
     ],
   },
 ]);
